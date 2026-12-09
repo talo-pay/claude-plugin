@@ -1,0 +1,14 @@
+{
+  "name": "talo-pay",
+  "owner": {
+    "name": "Talo",
+    "url": "https://talo.com.ar"
+  },
+  "description": "Talo plugins for Claude.",
+  "plugins": [
+    {
+      "name": "talo",
+      "source": "./"
+    }
+  ]
+}

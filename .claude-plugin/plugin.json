@@ -1,0 +1,19 @@
+{
+  "name": "talo",
+  "displayName": "Talo",
+  "version": "1.0.0",
+  "description": "Check your Talo Pay balance, payments and incoming transfers from Claude. Read-only until you confirm a change in Talo.",
+  "author": {
+    "name": "Talo",
+    "url": "https://talo.com.ar"
+  },
+  "homepage": "https://talo.com.ar/mcps/talo",
+  "repository": "https://github.com/talo-pay/claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["payments", "transfers", "balance", "argentina", "ars", "merchants"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://talo.com.ar/mcps/talo",
+  "supportUrl": "https://talo.com.ar/mcps/talo",
+  "privacyPolicyUrl": "https://talo.com.ar/privacy-policy",
+  "termsOfServiceUrl": "https://talopay.com/ar/terms-of-service"
+}
