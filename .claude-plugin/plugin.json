@@ -11,9 +11,5 @@
   "repository": "https://github.com/talo-pay/claude-plugin",
   "license": "Apache-2.0",
   "keywords": ["payments", "transfers", "balance", "argentina", "ars", "merchants"],
-  "icon": "./assets/icon.png",
-  "documentationUrl": "https://talo.com.ar/mcps/talo",
-  "supportUrl": "https://talo.com.ar/mcps/talo",
-  "privacyPolicyUrl": "https://talo.com.ar/privacy-policy",
-  "termsOfServiceUrl": "https://talopay.com/ar/terms-of-service"
+  "icon": "./assets/icon.png"
 }
